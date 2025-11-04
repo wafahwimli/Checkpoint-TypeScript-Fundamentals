@@ -1,0 +1,15 @@
+{
+  "name": "typescript-checkpoint",
+  "version": "1.0.0",
+  "description": "Checkpoint TypeScript Fundamentals",
+  "main": "checkpoint.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node checkpoint.js",
+    "dev": "ts-node checkpoint.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
